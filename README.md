@@ -53,4 +53,13 @@ For each port in the range, the script attempts a TCP connection using Python's 
 
 
 \## Example output
+Enter target (use 'localhost' for your own machine): localhost
+Start port (e.g. 1): 1
+End port (e.g. 1024): 1024
+Scanning localhost from port 1 to 1024...
+✅ Port 135 is OPEN
+Scan finished. Found 1 open port(s): [135]
 
+## Why I built this
+
+Practicing networking fundamentals and socket programming as part of learning cybersecurity basics.
